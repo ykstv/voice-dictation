@@ -1,0 +1,8 @@
+mlx-whisper
+sounddevice
+soundfile
+numpy
+pyperclip
+pynput
+rumps
+Pillow
